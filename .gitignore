@@ -1,0 +1,4 @@
+/config.php
+/storage/install.lock
+/uploads/*
+!/uploads/.htaccess
